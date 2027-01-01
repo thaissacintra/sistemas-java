@@ -1,3 +1,15 @@
+# Biblioteca
+
+Empréstimo e devolução de livros. Alunos podem ficar com até 3 livros e professores com até 5.
+
+Para rodar, dentro desta pasta:
+
+```bash
+java src/main/java/ads/poo/Main.java
+```
+
+## Diagrama de classes
+
 ```mermaid
 classDiagram
     direction TB
